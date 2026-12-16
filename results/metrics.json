@@ -1,0 +1,251 @@
+{
+  "dataset": {
+    "name": "scikit-learn digits",
+    "total_samples": 1797,
+    "feature_dim": 64,
+    "classes": 10,
+    "train_samples": 1437,
+    "test_samples": 360,
+    "split": "8:2, stratified, random_state=42",
+    "normalization": "pixel values divided by 16, scaled to [0,1]"
+  },
+  "environment": {
+    "python": "3.14.10",
+    "numpy": "2.5.5",
+    "sklearn": "1.10.0"
+  },
+  "main_model": {
+    "hidden_layer_sizes": [
+      128,
+      64
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "alpha": 0.0001,
+    "test_accuracy": 0.9806,
+    "train_time_s": 1.912,
+    "n_iter": 132,
+    "per_class": {
+      "0": {
+        "precision": 1.0,
+        "recall": 0.9722,
+        "f1": 0.9859,
+        "support": 36
+      },
+      "1": {
+        "precision": 0.9211,
+        "recall": 0.9722,
+        "f1": 0.9459,
+        "support": 36
+      },
+      "2": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 35
+      },
+      "3": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 37
+      },
+      "4": {
+        "precision": 0.973,
+        "recall": 1.0,
+        "f1": 0.9863,
+        "support": 36
+      },
+      "5": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "support": 37
+      },
+      "6": {
+        "precision": 1.0,
+        "recall": 0.9722,
+        "f1": 0.9859,
+        "support": 36
+      },
+      "7": {
+        "precision": 0.973,
+        "recall": 1.0,
+        "f1": 0.9863,
+        "support": 36
+      },
+      "8": {
+        "precision": 0.9412,
+        "recall": 0.9143,
+        "f1": 0.9275,
+        "support": 35
+      },
+      "9": {
+        "precision": 1.0,
+        "recall": 0.9722,
+        "f1": 0.9859,
+        "support": 36
+      }
+    }
+  },
+  "comparison": [
+    {
+      "name": "64",
+      "hidden_layer_sizes": [
+        64
+      ],
+      "test_accuracy": 0.9833,
+      "train_time_s": 2.256
+    },
+    {
+      "name": "128-64",
+      "hidden_layer_sizes": [
+        128,
+        64
+      ],
+      "test_accuracy": 0.9806,
+      "train_time_s": 1.907
+    },
+    {
+      "name": "256-128",
+      "hidden_layer_sizes": [
+        256,
+        128
+      ],
+      "test_accuracy": 0.9833,
+      "train_time_s": 2.528
+    },
+    {
+      "name": "128-64 (alpha=1e-2)",
+      "hidden_layer_sizes": [
+        128,
+        64
+      ],
+      "test_accuracy": 0.9806,
+      "train_time_s": 1.827,
+      "note": "更强 L2 正则"
+    }
+  ],
+  "confusion_matrix": [
+    [
+      35,
+      0,
+      0,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      35,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      37,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      35,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      36,
+      0,
+      0
+    ],
+    [
+      0,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      32,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      35
+    ]
+  ]
+}
