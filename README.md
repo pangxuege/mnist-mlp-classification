@@ -30,7 +30,7 @@ pip install scikit-learn numpy matplotlib
 测试集（360 张），随机种子固定为 42，结果可复现。
 
 数据引用：scikit-learn, "Optical recognition of handwritten digits dataset",
-https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load\_digits.html
+https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html
 
 ## 四、运行方式
 
